@@ -1,44 +1,55 @@
- # 🧮 Numerical Methods Calculator (NumeriX)
+# <img src="screenshots/app_icon.png" width="40" height="40" /> NumeriX: Numerical Methods Calculator
 
-An interactive Web and Desktop Application built using **Flutter** to perform numerical analysis calculations and solve complex mathematical models step-by-step.
+An interactive Flutter app that solves numerical analysis problems and shows the iteration steps for each method.
 
-> 🎓 **Academic Context:** Developed as a coursework project for the **Numerical Analysis** module at the **Faculty of Artificial Intelligence, Horus University**.
+> 🎓 **Academic context:** developed as a team coursework project for the Numerical Analysis module, Faculty of Artificial Intelligence, Horus University.
 
----
+## 📱 Screenshots
 
-## 🚀 Live Demo
-* **Web App Link:** [NumeriX Live App](https://numerix-calculator.netlify.app)
+| Mobile | Tablet |
+|---|---|
+| <img src="flutter_01.png" width="250"> | <img src="flutter_02.png" width="300"> |
 
----
+## ✨ Implemented Methods
 
-## ✨ Key Features & Implemented Algorithms
+**Root Finding:** Bisection, False Position, Newton-Raphson, Secant
 
-### 1. Non-Linear Equations (Root Finding)
-* Bisection Method
-* False Position (Regula Falsi)
-* Newton-Raphson Method
-* Secant Method
+**Linear Systems:** Doolittle LU Decomposition, Thomas Algorithm (tridiagonal)
 
-### 2. Systems of Linear Algebraic Equations
-* Direct Methods: *Gauss Elimination*, *Gauss-Jordan Elimination*, *LU Decomposition*
-* Iterative Methods: *Jacobi Method*, *Gauss-Seidel Method*
+**Iterative Solutions:** Jacobi, Gauss-Seidel
 
-### 3. Interpolation & Approximation
-* Lagrange Interpolation
-* Newton's Divided Difference
+**Interpolation:** Newton Forward, Newton Backward, Stirling, Lagrange
 
-### 4. Numerical Integration
-* Trapezoidal Rule
-* Simpson's 1/3 Rule & Simpson's 3/8 Rule
+## 🧩 Features
 
----
+- Type functions as math expressions and see the result step by step
+- Adjustable decimal precision for all calculations
+- Dark UI that adapts to mobile and tablet screens
 
-## 🛠️ Tech Stack & Deployment
-* **Framework:** Flutter Web & Desktop
-* **Language:** Dart
-* **Hosting Platform:** Netlify
+## 🛠️ Tech Stack
 
- 
+- Flutter and Dart
+- Riverpod (state management)
+- math_expressions (parsing functions)
+- fl_chart (charts)
 
-# Run the app
+## 📂 Project Structure
+
+```
+lib/
+├── core/       # expression parser, precision, validators
+├── methods/    # root_finding, linear_systems, iterative, interpolation
+├── models/     # input, result and precision models
+└── ui/         # screens, widgets, theme
+```
+
+## ▶️ Run Locally
+
+Requires the [Flutter SDK](https://docs.flutter.dev/get-started/install).
+
+```bash
+git clone https://github.com/balelmohemad53/Numerical-methods-calculator.git
+cd Numerical-methods-calculator
+flutter pub get
 flutter run
+```
